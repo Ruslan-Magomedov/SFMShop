@@ -43,3 +43,6 @@ class Product:
 
     def total(self) -> int|float:
         return self.price * self.quantity
+
+    def apply_discount(self):
+        ...
