@@ -49,3 +49,6 @@ class Product:
 
     def check_stock(self):
         ...
+
+    def update_stock(self):
+        ...
