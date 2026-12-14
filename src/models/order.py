@@ -20,3 +20,6 @@ class Order:
         if not isinstance(product, Product):
             return NotImplemented
         self.products.append(product)
+
+    def update_stock(self, you):
+        ...
