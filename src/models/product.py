@@ -46,3 +46,9 @@ class Product:
 
     def apply_discount(self):
         ...
+
+    def check_stock(self):
+        ...
+
+    def update_stock(self):
+        ...
