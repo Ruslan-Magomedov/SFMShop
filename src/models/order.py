@@ -21,9 +21,5 @@ class Order:
             return NotImplemented
         self.products.append(product)
 
-<<<<<<< HEAD
     def update_stock(self, you):
-=======
-    def update_stock(self, li):
->>>>>>> main
         ...

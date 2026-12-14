@@ -50,9 +50,5 @@ class Product:
     def check_stock(self):
         ...
 
-<<<<<<< HEAD
-    def update_stock(self, me):
-=======
     def update_stock(self, love):
->>>>>>> main
         ...
