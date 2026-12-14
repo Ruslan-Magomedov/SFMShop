@@ -50,5 +50,5 @@ class Product:
     def check_stock(self):
         ...
 
-    def update_stock(self, item, discount):
+    def update_stock(self, item, lovely):
         ...
