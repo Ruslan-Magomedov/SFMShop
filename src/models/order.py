@@ -21,5 +21,5 @@ class Order:
             return NotImplemented
         self.products.append(product)
 
-    def update_stock(self, li):
+    def update_stock(self, you):
         ...
